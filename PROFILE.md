@@ -2,8 +2,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6E57F7&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Aaditya+Malhotra+%F0%9F%91%8B;Full-Stack+Developer;Builder+of+Weird+%26+Useful+Things;CS+Student)](https://git.io/typing-svg)
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=6E57F7&height=120&section=header&text=&fontSize=0)
-
 </div>
 
 ---
@@ -13,7 +11,6 @@
 - 🎓 **IIIT Delhi**: B.Tech in Computer Science & Applied Mathematics (CSAM), Class of 2030
 - 🚀 I build full-stack web apps, real-time tools and the occasional browser game
 - 🧩 Currently hacking on [**tank-wars**](https://github.com/iamaadityam/tank-wars), a multiplayer artillery game where you fire mathematical functions
-- 💼 Open to internships, collaborations, and open-source contributions
 - 📬 **malhotraaaditya1.m@gmail.com**
 
 <div align="center">
