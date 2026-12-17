@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 **IIIT Delhi**
+- 🎓 **IIIT Delhi**: B.Tech in Computer Science & Applied Mathematics (CSAM), Class of 2030
 - 🚀 I build full-stack web apps, real-time tools and the occasional browser game
 - 🧩 Currently hacking on [**tank-wars**](https://github.com/iamaadityam/tank-wars), a multiplayer artillery game where you fire mathematical functions
 - 💼 Open to internships, collaborations, and open-source contributions
