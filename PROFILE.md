@@ -10,19 +10,18 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 **YOUR_COLLEGE**: YOUR_DEGREE
+- 🎓 **IIIT Delhi**
 - 🚀 I build full-stack web apps, real-time tools and the occasional browser game
 - 🧩 Currently hacking on [**tank-wars**](https://github.com/iamaadityam/tank-wars), a multiplayer artillery game where you fire mathematical functions
 - 💼 Open to internships, collaborations, and open-source contributions
-- 📬 **YOUR_EMAIL**
+- 📬 **malhotraaaditya1.m@gmail.com**
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white)](https://github.com/iamaadityam)
 [![Portfolio](https://img.shields.io/badge/Portfolio-6E57F7.svg?logo=vercel&logoColor=white)](https://aaditya-malhotra-portfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/YOUR_X)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/malhotra-aaditya)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:malhotraaaditya1.m@gmail.com)
 
 </div>
 
